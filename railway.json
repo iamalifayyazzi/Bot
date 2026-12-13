@@ -1,0 +1,8 @@
+{
+  "$schema": "https://railway.com/railway.schema.json",
+  "deploy": {
+    "startCommand": "sh -c 'f=$(grep -rl \"Application.builder\" --include=*.py . | head -n1); echo \"Running: $f\"; exec python \"$f\"'",
+    "restartPolicyType": "ON_FAILURE",
+    "restartPolicyMaxRetries": 10
+  }
+}
